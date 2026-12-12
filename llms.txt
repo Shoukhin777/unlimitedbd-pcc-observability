@@ -1,0 +1,18 @@
+# UnlimitedBD PCC Observability
+
+> Collect selected WAN interface counters from RouterOS and compare measured per-lane throughput and normalized share over an observation window.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Explicit logical lane labels mapped to authorized interface names, before/after byte counters and expected relative weights.
+
+Outputs: Per-lane receive/transmit Mbps, traffic share, expected share and reset evidence.
+
+Limits: Measures interface counters, not individual connections or proof of PCC correctness. Unrelated traffic can affect shares. No speed tests, route changes or live router queries during verification.

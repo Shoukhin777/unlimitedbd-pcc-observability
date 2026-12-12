@@ -1,0 +1,21 @@
+{
+  "interval_ms": 1000,
+  "lanes": [
+    {
+      "id": "wan-a",
+      "weight": 1,
+      "before_rx": 100,
+      "after_rx": 1000100,
+      "before_tx": 0,
+      "after_tx": 100000
+    },
+    {
+      "id": "wan-b",
+      "weight": 1,
+      "before_rx": 0,
+      "after_rx": 1000000,
+      "before_tx": 0,
+      "after_tx": 100000
+    }
+  ]
+}
